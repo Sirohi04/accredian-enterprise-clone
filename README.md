@@ -1,10 +1,10 @@
 # Accredian Enterprise Page (Partial Clone)
 
 ## Live Link
-(Add your Vercel link here)
+https://accredian-enterprise-clone-six.vercel.app
 
 ## GitHub Repository
-(Add your GitHub link here)
+https://github.com/Sirohi04/accredian-enterprise-clone
 
 ## Tech Stack
 - Next.js (App Router)
@@ -13,32 +13,34 @@
 - Next.js API Routes
 
 ## Features
-- Fully responsive landing page
-- Navigation menu with smooth scroll
-- Hero section with CTA buttons
-- Features & Programs sections
-- Lead capture form with API integration
-- Clean UI and reusable components
+- Responsive landing page
+- Navigation menu with smooth scrolling
+- Hero section with call-to-action buttons
+- Features section
+- Programs section
+- Lead capture form
+- Footer
+- API integration using Next.js route handler
 
 ## Setup Instructions
-1. Clone the repository  
-2. Run `npm install`  
-3. Run `npm run dev`  
+1. Clone the repository
+2. Run `npm install`
+3. Run `npm run dev`
 4. Open `http://localhost:3000`
 
-## Approach
-I broke the UI into reusable components (Navbar, Hero, Features, Programs, LeadForm, Footer).  
-Focused on clean structure, responsiveness, and simple navigation.
+## Approach Taken
+The page was broken into reusable components such as Navbar, Hero, Features, Programs, LeadForm, and Footer.  
+The goal was to keep the structure clean, modular, and easy to scale while ensuring responsiveness across screen sizes.
 
 ## API Integration
-Created a Next.js API route `/api/lead` to handle form submission.
+A mock API route was created using Next.js route handlers at `/api/lead` to process lead form submissions.
 
-## AI Usage
-I built the project independently from scratch including UI, structure, and logic.  
-AI tools were used only for minor debugging and code improvements.
+## AI Usage Explanation
+I built the project independently from scratch, including the page structure, components, responsiveness, and deployment. AI tools were used only for limited support such as debugging, code refinement, and validating implementation ideas.
 
-## Improvements
-- Add animations and transitions
-- Store leads in database
-- Add FAQ & testimonials
-- Improve UI further to match original design
+## Improvements With More Time
+- Add FAQ and testimonials sections
+- Improve animations and micro-interactions
+- Store lead form data in a database
+- Improve accessibility and SEO
+- Make the UI closer to the reference design
